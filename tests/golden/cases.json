@@ -1,0 +1,18 @@
+[
+  {
+    "name": "entities_simple",
+    "text": "Apple CEO Tim Cook presented the iPhone 15 in California.",
+    "schema": {"entities": {"person": "", "company": "", "product": "", "location": ""}}
+  },
+  {
+    "name": "classification_simple",
+    "text": "This product is amazing and works great.",
+    "schema": {"classifications": [{"task": "sentiment", "labels": ["positive", "neutral", "negative"], "multi_label": false, "cls_threshold": 0.5}]}
+  },
+  {
+    "name": "structure_simple",
+    "text": "iPhone 15 costs $999 with 256GB storage.",
+    "schema": {"json_structures": [{"product": {"name": "", "price": "", "storage": ""}}]}
+  }
+]
+

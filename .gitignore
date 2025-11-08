@@ -1,0 +1,6 @@
+# Ignore nested repo and local artifacts
+GLiNER2/
+.DS_Store
+__pycache__/
+*.pyc
+tests/golden/outputs.*.json
